@@ -1,0 +1,120 @@
+
+.page-suivi {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+}
+
+.suivi-main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 40px;
+}
+
+.suivi-retour {
+    display: inline-block;
+    background-color: #d9d9d9;
+    color: black;
+    padding: 8px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.suivi-main h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.suivi-commande {
+    background-color: #f3e9e9;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.suivi-commande h2 {
+    font-size: 25px;
+}
+
+.suivi-produits {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.suivi-produits img {
+    width: 220px;
+    height: 150px;
+    object-fit: contain;
+    background-color: white;
+}
+
+.suivi-produits div {
+    text-align: left;
+}
+
+.suivi-etapes {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #aaa;
+    margin: 45px 0 30px;
+    padding-top: 20px;
+}
+
+.suivi-etape {
+    text-align: center;
+    width: 30%;
+}
+
+.suivi-rond {
+    background-color: #ddd;
+    width: 45px;
+    height: 45px;
+    border: 1px solid #888;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+}
+
+.suivi-rond.actif {
+    background-color: #800020;
+    color: white;
+}
+
+.suivi-annuler {
+    display: block;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 45px;
+    margin: 30px auto;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.suivi-annuler:hover {
+    background-color: #333;
+}
+
+.suivi-statut {
+    margin: 30px 0;
+}
+
+.suivi-aide {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.suivi-aide a {
+    display: inline-block;
+    width: 220px;
+    padding: 12px;
+    background-color: #d9d9d9;
+    color: black;
+    text-decoration: none;
+}

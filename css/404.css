@@ -1,0 +1,31 @@
+.erreur {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 60vh;
+  padding: 60px 28px;
+  font-family: "Playfair Display", serif;
+  text-align: center;
+}
+
+.erreur-code {
+  font-size: 6rem;
+  font-style: italic;
+  color: var(--bordeaux);
+  line-height: 1;
+}
+
+.erreur h1 {
+  font-style: italic;
+  font-weight: normal;
+  font-size: 2rem;
+}
+
+.erreur .bouton {
+  display: inline-block;
+  width: auto;
+  padding: 10px 40px;
+  text-decoration: none;
+}

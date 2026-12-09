@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    color: #080808;
+    font-family: 'Playfair Display', serif;
+}
+
+.catalogue {
+    min-height: 70vh;
+    padding: 32px 5% 80px;
+    background: #888383;
+}
+
+.catalogue h1 {
+    margin: 0 0 28px;
+    color: white;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.produits {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 70px 28px;
+}
+
+.produit {
+    overflow: hidden;
+    background: white;
+    text-align: center;
+}
+
+.produit-lien {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.produit img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    border-bottom: 1px solid #777;
+    object-fit: contain;
+    background: white;
+    padding: 40px 0px 40px;
+}
+
+.produit-infos {
+    padding: 30px 8px 12px;
+}
+
+.produit h2 {
+    margin: 0;
+    font-size: 21px;
+}
+
+.description {
+    margin: 0 0 8px;
+    font-family: 'Italianno', cursive;
+    font-size: 20px;
+}
+
+.etoiles {
+    margin: 0 0 6px;
+    font-size: 15px;
+}
+
+.prix {
+    margin: 0;
+    font-size: 20px;
+}
+
+.prix span {
+    font-size: 13px;
+}
+
+.bouton-supprimer {
+    background-color: #800020;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 15px;
+}
+
+@media (max-width: 900px) {
+    .produits {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 20px;
+    }
+}
+
+@media (max-width: 520px) {
+    .catalogue {
+        padding: 24px 16px 48px;
+    }
+
+    .produits {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .produit img {
+        height: 250px;
+    }
+}

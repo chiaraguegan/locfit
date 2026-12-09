@@ -1,0 +1,6 @@
+[hidden] { display: none !important; }
+@media (max-width: 650px) {
+    .navbar { flex-wrap: wrap; gap: .75rem; }
+    .navbar .search { order: 2; flex: 1 0 100%; }
+    .navbar .search input { min-width: 0; }
+}

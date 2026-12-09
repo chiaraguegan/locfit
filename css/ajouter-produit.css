@@ -1,0 +1,31 @@
+.page-produit {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.page-produit h1 {
+  font-style: italic;
+}
+
+.page-produit .texte {
+  background-color: #857b7b;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.page-produit .etoiles {
+  font-size: 2rem;
+  color: black;
+}
+
+.page-produit .bouton {
+  background-color: #555;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 40px;
+  cursor: pointer;
+}
+

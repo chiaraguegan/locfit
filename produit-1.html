@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vélo elliptique · Locfit</title>
+    <link rel="stylesheet" href="./css/navbar.css">
+    <link rel="stylesheet" href="./css/accueil.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/products.css">
+    <link rel="stylesheet" href="./css/404.css">
+    <link rel="stylesheet" href="./css/pannier.css">
+    <link rel="stylesheet" href="./css/compte.css">
+    <link rel="stylesheet" href="./css/ajouter-produit.css">
+    <link rel="stylesheet" href="./css/suivi-location.css">
+    <link href="https://fonts.googleapis.com/css2?family=GFS+Didot&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/demo.css">
+</head>
+<body>
+
+
+    <header class="navbar">
+
+  <a href="./index.html"><img src="./img/logo-locfit.svg" alt="Logo Locfit"></a>
+
+  <form class="search" action="./catalogue.html">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="search" name="q" aria-label="Rechercher un équipement" placeholder="Rechercher un équipement, une activité...">
+  </form>
+
+  <div class="links">
+    <a href="./mes-locations.html">Commandes</a>
+    <a href="./connexion.html" aria-label="Compte"><i class="fa-solid fa-user"></i></a>
+    <a href="./panier.html" aria-label="Panier"><i class="fa-solid fa-basket-shopping"></i></a>
+  </div>
+</header>
+
+    <main class="page">
+
+        <article class="carte">
+
+            <div class="gauche">
+                <img src="./img/muscu.png" alt="Vélo elliptique">
+            </div>
+
+            <div class="droite">
+
+                <h1>Vélo elliptique</h1>
+
+                <p>Pour vos séances cardio</p>
+
+                <p>Niveau : <span class="etoiles">★ ★ ★</span></p>
+
+                <h2>Dates de location</h2><p>Simulation de location · 24 € / jour</p>
+
+                <form id="form-dates" data-produit="1" data-prix="24">
+
+                    <label>Date de début</label>
+                    <input type="date" name="date_debut"
+                        id="date_debut" required>
+
+                    <label>Date de fin</label>
+                    <input type="date" name="date_fin"
+                        id="date_fin" required>
+
+                    <button class="bouton" type="submit">
+                        Estimer le prix
+                    </button>
+
+                </form>
+
+                <div id="message-location" role="status"></div>
+
+                <form id="ajout-demo">
+
+                    <button class="bouton" type="submit"
+                        id="ajouter-panier" disabled>
+                        Ajouter au panier →
+                    </button>
+
+                </form>
+
+                <button class="avis" id="bouton-avis" type="button">
+                    Avis
+                </button>
+
+            </div>
+
+        </article>
+
+        <section class="section-avis cache" id="section-avis">
+
+            <h2 class="avis-titre">Avis clients :</h2>
+
+            <div class="avis-carte">
+                <div class="avis-photo">M</div>
+
+                <div class="avis-contenu">
+                    <p class="avis-etoiles">★★★☆☆</p>
+                    <p class="avis-texte">Très bon vélo !</p>
+                </div>
+            </div>
+
+            <div class="avis-carte">
+                <div class="avis-photo">L</div>
+
+                <div class="avis-contenu">
+                    <p class="avis-etoiles">★★★★☆</p>
+                    <p class="avis-texte">Parfait</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="notification"></div>
+
+    <footer class="footer">
+    <a href="./index.html" class="footer-logo">
+        <img src="./img/logo-locfit.svg" alt="Logo Locfit">
+    </a>
+
+<div class="footer-contenu">
+
+        <div class="footer-colonne">
+            <h2>Contact</h2>
+            <a href="mailto:contact@locfit.fr">contact@locfit.fr</a>
+            <a href="tel:0123456789">01.23.45.67.89</a>
+
+            <div class="reseaux">
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+
+        <nav class="footer-colonne" aria-label="Explorer Locfit">
+            <h2>Explorer Locfit</h2>
+            <a href="./index.html">Accueil</a>
+            <a href="#">Vélo</a>
+            <a href="#">Muscu</a>
+            <a href="#">Course</a>
+            <a href="#">Vêtements</a>
+            <a href="#">Panier</a>
+        </nav>
+
+        <nav class="footer-colonne" aria-label="Informations légales">
+            <h2>Mentions légales</h2>
+            <a href="#">À propos</a>
+            <a href="#">FAQ</a>
+            <a href="#">Mentions légales</a>
+        </nav>
+
+    </div>
+
+    <p class="copyright">©2026 Locfit. Tous droits réservés.</p>
+</footer>
+
+
+    
+
+
+<script src="./js/location-demo.js" type="module"></script>
+</body>
+</html>
